@@ -42,6 +42,8 @@ X：[@inuyatadahiro](https://x.com/inuyatadahiro)
 
 以下是我们的实验网址和实测数据。
 
+[**▸ 在线试玩 Rainfog**](https://inuyatadahiro.github.io/Rainfog-CAPTCHA/rainfog.html) ｜ [技术说明](https://inuyatadahiro.github.io/Rainfog-CAPTCHA/rainfog-doc.html) ｜ [仓库](https://github.com/inuyatadahiro/Rainfog-CAPTCHA)
+
 但是该方案目前存在理论上限和实际弱点。我在研究中发现，该方案在高帧率渲染下人眼的捕捉效果极好，很容易得到准确答案；但是在低帧率的情况下，例如老旧设备中，人眼的捕捉会因为单位的跳跃性和不可捕捉性从而丢失，导致整体观感和乱码一致。这部分的算法仍在优化中，目前我的核心思路是在目标答案的周围设置一圈不动点，这部分的效果会使人眼阅读时无论如何能够保持在一定程度下相对稳定地捕捉到目标答案，但是也有部分情况会导致丢失数据。
 
 相关的优化还在持续推进中。目前的算法按照实际成果上可以满足最低 80 帧的刷新率，已经可以使用的状态。
